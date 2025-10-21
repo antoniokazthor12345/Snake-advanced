@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🐍 Snake Advanced</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🐍 Snake Advanced</h1>
+
+    <div class="scoreboard">
+      <p>Puntaje: <span id="score">0</span></p>
+      <p>Mejor Puntaje: <span id="highscore">0</span></p>
+    </div>
+
+    <canvas id="game" width="400" height="400"></canvas>
+
+    <button id="restart">🔁 Reiniciar</button>
+  </div>
+
+  <!-- sonidos -->
+  <audio id="eatSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7d58a5f92b.mp3?filename=collectcoin-6075.mp3"></audio>
+  <audio id="gameOverSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_1bb7e9f61c.mp3?filename=game-over-arcade-6435.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
